@@ -1,0 +1,146 @@
+* {
+    font-family: Arial ;
+}
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+#header {
+   width: 100%;
+    background-color:midnightblue ;
+    margin: auto;
+
+}
+
+nav ul{
+    display: flex;
+    justify-content: space-between;
+    padding: 0;
+    /*
+    display: flex; betyr alle tekst i samme rad
+        justify-content: space-between; lag mellom rom mellom
+        padding: 0;
+         */
+
+}
+.logo{
+    background: linear-gradient(90deg, purple 50%, #ffd166 50%);
+    -webkit-background-clip: text; background-clip: text;
+    color: transparent; -webkit-text-fill-color: transparent;
+          /* større sirkel */
+    font-size: 50px;                      /* større bokstaver */
+    font-weight: 900;
+
+    width: 15px; height: 15px;  /* fetere */
+    letter-spacing: 1px;                  /* litt bredere uttrykk */
+}
+
+nav li{
+display: inline-block;
+    padding: 25px;
+    font-size: 20px;
+    margin: auto;
+    /* display: inline-block; betyr slett punkter fra liste
+        padding: 25px; betyr header skal være i box som 25 størrelse
+
+        font-size: 24px;
+        margin: auto;*/
+}
+
+nav li a {
+    text-decoration: none;
+    color: white;
+    /*  text-decoration: none; betyr slett linje under tekst
+        color: white;*/
+}
+/*  font-size: 20px;
+    color: black;
+    text-decoration:none;*/
+nav a:hover{
+    font-size: 20px;
+    color: lightblue;
+    text-decoration:none;
+}
+/* width: 500px;
+    margin: auto;
+    text-align: center;*/
+main{
+margin: auto;
+   text-align: center;
+}
+
+h1{
+
+    font-size:xxx-large;
+}
+
+/*color: ButtonFace; den bruker når vil vi tekst vises i baground*/
+ div h2{
+     font-size: 42px;
+     color: hotpink;
+
+ }
+ .splet{
+     background: linear-gradient(90deg, #222 50%, #ffd166 50%);
+     -webkit-background-clip: text; background-clip: text;
+     color: transparent; -webkit-text-fill-color: transparent;
+ }
+ /*     background: linear-gradient(90deg, #222 50%, #ffd166 50%); den legge to bagrund color
+*/
+ .sweet{
+     background: linear-gradient(90deg, darkblue 50%, rosybrown 50%);
+     -webkit-background-clip: text; background-clip: text;
+     color:transparent ; -webkit-text-fill-color: transparent;
+
+
+
+ }
+#main-content{
+    margin: auto;
+    text-align: center;
+
+
+}
+
+#mainUnder{
+    margin-bottom: 20px;
+
+}
+.undeMain a {
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+
+}
+/*.undeMain #oss a{
+    color: darkblue;
+}*/
+#mainUnde{
+    margin: 4px;
+    background-color: #ffd166;
+}
+#oss{
+    margin: 4px;
+    background-color:rosybrown;
+
+}
+
+#footer{
+    margin-top: auto;
+    text-align: center;
+    width: 100%;
+    background-color:purple;
+
+
+}
